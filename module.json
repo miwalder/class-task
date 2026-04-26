@@ -1,0 +1,20 @@
+{
+    "id": "class-task",
+    "name": "Class Tasks",
+    "description": "Create assignments for classes with submission functions and a teacher overview.",
+    "version": "1.5.0",
+    "licence": "GPL-2.0",
+    "humhub": {
+        "minVersion": "1.14.0"
+    },
+    "dependencies": {
+        "calendar": "*"
+    },
+    "authors": [
+        {
+            "name": "Michael Walder",
+            "email": "walder@didaktis.ch",
+            "role": "Developer"
+        }
+    ]
+}
